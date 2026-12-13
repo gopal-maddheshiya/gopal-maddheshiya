@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 148" width="100%" height="auto">
+  <defs>
+    <style>
+      .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif; }
+      .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; }
+    </style>
+  </defs>
+
+  <!-- Card 1: Java & DSA -->
+  <g transform="translate(1, 1)">
+    <rect x="0" y="0" width="296" height="146" rx="10" fill="#181512" stroke="#2E2823" stroke-width="1.2" />
+    <text x="20" y="30" fill="#F97316" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">01 · JAVA &amp; DSA</text>
+    <text x="20" y="56" fill="#F5F0EB" font-size="16" font-weight="700" class="sans">Problem Solving</text>
+    <text x="20" y="84" fill="#A8A29E" font-size="12.5" class="sans">
+      <tspan x="20" dy="0">Daily practice in Java on LeetCode</tspan>
+      <tspan x="20" dy="19">with deliberate focus on Big-O</tspan>
+      <tspan x="20" dy="19">time and space complexity.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 2: Full-Stack Web -->
+  <g transform="translate(312, 1)">
+    <rect x="0" y="0" width="296" height="146" rx="10" fill="#181512" stroke="#2E2823" stroke-width="1.2" />
+    <text x="20" y="30" fill="#F97316" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">02 · FULL-STACK WEB</text>
+    <text x="20" y="56" fill="#F5F0EB" font-size="16" font-weight="700" class="sans">End-to-End Products</text>
+    <text x="20" y="84" fill="#A8A29E" font-size="12.5" class="sans">
+      <tspan x="20" dy="0">Web apps built with React,</tspan>
+      <tspan x="20" dy="19">TypeScript, TanStack Start, Node.js,</tspan>
+      <tspan x="20" dy="19">PostgreSQL, and MongoDB.</tspan>
+    </text>
+  </g>
+
+  <!-- Card 3: Clean Engineering -->
+  <g transform="translate(623, 1)">
+    <rect x="0" y="0" width="296" height="146" rx="10" fill="#181512" stroke="#2E2823" stroke-width="1.2" />
+    <text x="20" y="30" fill="#F97316" font-size="10.5" font-weight="700" letter-spacing="0.8" class="mono">03 · ARCHITECTURE</text>
+    <text x="20" y="56" fill="#F5F0EB" font-size="16" font-weight="700" class="sans">Clean Engineering</text>
+    <text x="20" y="84" fill="#A8A29E" font-size="12.5" class="sans">
+      <tspan x="20" dy="0">Modular component design,</tspan>
+      <tspan x="20" dy="19">predictable REST APIs, row-level</tspan>
+      <tspan x="20" dy="19">security, and clean Git history.</tspan>
+    </text>
+  </g>
+</svg>
